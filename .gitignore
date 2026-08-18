@@ -28,3 +28,4 @@ tmp/
 
 # Node Dependencies
 node_modules/
+.mcp.json
