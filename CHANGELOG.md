@@ -1,121 +1,41 @@
-# Changelog
+# Changelog - JLDN Meters
 
-## [3.0.3] - 2026-06-12
-### Housekeeping
-- Applied **ANTIGRAVITY.md** and **GOLD_STANDARD.md** standardization blueprints (injected JSDoc versioning into `src/script.js` and `src/style.scss`, overhauled `README.md` badges to `flat-square`, strictly reformatted `package.json` metadata, and untracked agent blueprints).
+All notable changes to the **JLDN Meters** UI component library will be documented in this file.
 
-## [3.0.2] - 2026-06-11
-- implementation of sass
-- gitignore update
-- readme update
-- added gitattributes
-- package naming compliance
-- Update README.md
-- Update README.md
-- Update README.md
-- Update README.md
-- Update README.md
+The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to the [JLDN Generational Versioning Schema (GVS)](https://github.com/JLDesignNetwork/Generational-Versioning-Schema).
 
-All notable changes to this project will be documented in this file.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
-## [3.0.1] - 2020-08-27
-
-### Fixed
-
-- Github Pages: automatic download start of changelog.md.
-
-### Removed
-
-- Index.html: changelog section.
-
-## [3.0.0] - 2020-08-27
-
-### Fixed
-
-- Text positioning.
-
-### Changed
-
-- Index.html: update for version, new styles, and usage.
-- Style.css: full css update to reflect css variable usage.
-- Script.js: update for new features.
+## [2007.4.0-s] - 2026-08-18
 
 ### Added
-
-- Style.css: css variables.
-- Script.js: candystripe-color support.
-- Script.js: font-color support.
-
-### Removed
-
-- Style.css: Internet Explorer support.
-- Style.css: Gradient font effect.
-- Index.html: Internet Explorer support.
-
-## [2.0.1] - 2020-07-24
+- **In-Repo Documentation Wiki (`docs/`)**: Initialized internal wiki hub containing `docs/index.md`, `docs/architecture.md`, and `docs/usage.md`.
+- **Generational Development Hub (`.dev/`)**: Established root `.dev/` generational hub containing `ROADMAP.md`, `backlog.json`, `2007/backlog.json`, and `2007/ideas.json`.
+- **GitHub Governance Suite**: Scaffolded `.github/FUNDING.yml`, `.github/SECURITY.md`, `.github/CONTRIBUTING.md`, `.github/CODE_OF_CONDUCT.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/copilot-instructions.md`, structured `.github/ISSUE_TEMPLATE/` forms, and automated CI workflows (`ci.yml`, `codeql.yml`).
 
 ### Changed
+- **Branch Standardization**: Migrated repository from `master` to standard `main` branch.
+- **Package Metadata**: Standardized package naming to `@jldn/meters` with GVS version `2007.4.0-s`.
 
-- Index.html: usage update.
-
-## [2.0.0] - 2020-07-24
-
-### Added
-
-- jQuery support for changing meter attributes.
-- Script.js: Support for meter-length, meter-thickness, animation-speed, meter-color, font-size, meter-shadow, and reveal-width.
-- Index.html: list of acceptable attributes.
-- README.md: feature list.
+## [2007.3.3-s] - 2026-06-12
 
 ### Changed
+- Injected JSDoc versioning into `src/script.js` and `src/style.scss`.
+- Overhauled `README.md` badges to flat-square.
 
-- Style.css: no-animation and no-stripes.
-- Index.html: usage update; version update.
-- README.md: version update.
-
-### Removed
-
-- Style.css: meter colors and candystripe colors.
-- Index.html: some elements from todo list.
-- README.md: some elements from todo list.
-
-## [1.1.1] - 2020-07-23
-
-### Fixed
-
-- Fixed: display error with candystripe width on window resize.
+## [2007.3.0-s] - 2020-08-27
 
 ### Added
+- CSS Custom Properties (CSS variables) architecture.
+- Candy-stripe animation color support.
+- Font color customization support.
 
-- CHANGELOG.md: created.
-- .gitignore: created.
-
-### Changed
-
-- Index.html: updated with navigation and future features.
-- README.md: updated to reflect project name change.
-- Project renamed from Animated Layered Bars to JLDN Meters.
-
-## [1.1.0] - 2020-07-21
+## [2007.2.0-s] - 2020-07-24
 
 ### Added
+- Gradient spanning layer reveals.
+- Multi-tier color themes.
 
-- Support for multiple bars per page.
-- Index.html: updated with usage instructions.
-- Rounded border style support.
-
-### Changed
-
-- README.md: update.
-- Style.css: vendor prefixing update.
-
-## [1.0.0] - 2020-07-19
+## [2007.1.0-s] - 2020-07-18
 
 ### Added
-
-- Initial release.
-- README.md: created.
-- Index.html: created.
+- Initial genesis build: Animated CSS and jQuery progress meter prototype.

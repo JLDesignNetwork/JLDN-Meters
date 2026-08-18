@@ -1,43 +1,50 @@
-# JLDN Meters v3.0.3
+# JLDN Meters
 
-![GitHub issues](https://img.shields.io/github/issues/JLDesignNetwork/JLDN-Meters?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/JLDesignNetwork/JLDN-Meters?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/JLDesignNetwork/JLDN-Meters?style=flat-square)
-![GitHub license](https://img.shields.io/github/license/JLDesignNetwork/JLDN-Meters?style=flat-square)
-![GitHub repo size](https://img.shields.io/github/repo-size/JLDesignNetwork/JLDN-Meters?style=flat-square)
-![GitHub all releases](https://img.shields.io/github/downloads/JLDesignNetwork/JLDN-Meters/total?style=flat-square)
+[![GVS](https://img.shields.io/badge/GVS-2007.4.0--s-purple?style=flat-square)](https://github.com/JLDesignNetwork/Generational-Versioning-Schema)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jldesignnetwork)
 
-## Table of Contents
-- [Description](#description)
-- [Features](#features)
-- [Usage](#usage)
-- [Todo](#todo)
+Welcome to **JLDN Meters** (JLDN Generational Versioning Schema: `2007.4.0-s`), a lightweight, animated, multi-layered CSS and JavaScript progress meter library designed with gradient reveals and CSS custom properties.
 
-## Description
+---
 
-The code contained in this package is a result of searching for a way to implement a meter with a gradient background, but with a reveal based on a set inner width. The result is animated, layered HTML elements designed to mimick the html meter / progress tag.
+## Overview
 
-The CSS code and HTML layout provided has been edited from its original form. Both the CSS and HTML layout was designed by Chris Coyier @ [CSS-Tricks](http://css-tricks.com).
+JLDN Meters provides customizable, accessible, and high-performance progress bars that reveal multi-layered gradients and animated candy-striping effects.
 
-These bars have been designed to 'reveal' a gradient that is hidden. The idea came about while working with a strength meter. The built HTML meter tag has the not the capability to reveal a section of the bar, nor does it allow full gradient spanning while having a visual indicator on the meter. These bars consist of 4 layers. Layer one contains a full spanning gradient, from red to green. Layer two consists of a striped layer with transparency. Layer three consists of cover, that reveals the gradients below. The last layer is a text layer that can always be seen.
+* **Author:** Jeff Langdon (JL Design Network)
+* **Version:** `2007.4.0-s` (Stable Release)
+* **Active Generation:** `2007`
 
-## Features
+---
 
-- Meter length control
-- Meter height (thickness) control
-- Meter background color control
-- Meter shadow control
-- Font size control
-- Animation speed control
-- Reveal width control
-- Candystripe color control
-- Font color control
+## 📚 Documentation & Quick Links
 
-## Instructions
+- 📖 **[Knowledge Base Wiki Index](docs/index.md):** Complete component documentation.
+- 🏗️ **[Component Architecture](docs/architecture.md):** Layered DOM structure and CSS variables token design.
+- 🛠️ **[Usage & Integration Guide](docs/usage.md):** Quick start markup, CSS custom properties API, and JS initialization.
+- 🗺️ **[Strategic Roadmap](.dev/ROADMAP.md):** Generational roadmap and future horizons.
+- 📝 **[Changelog](CHANGELOG.md):** Component release history.
 
-All instructions and usage information can be found @ [JLDN.org](https://www.repo.jldn.org/JLDN-Meters/) or [Github IO](https://jldesignnetwork.github.io/JLDN-Meters/).
+---
 
-The image below provides samples of the current meter styles in place.
-![JLDN Meter Examples](https://www.repo.jldn.org/JLDN-Meters/animatedbars-sample.png)
+## Core Features
 
-## Todo
+- **Layer Reveal Architecture:** Multi-layered progress bars with hardware-accelerated linear gradients.
+- **Candy-Stripe Animations:** Smooth continuous keyframe animation patterns.
+- **CSS Custom Properties (Variables):** Semantic design tokens for runtime dynamic theming (`--meter-*`).
+- **Accessible Typography:** High-contrast labels and accessible markup.
+
+---
+
+## Funding & Support
+
+If you find this component library helpful, consider supporting ongoing development:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jldesignnetwork)
+
+---
+
+## License & Attribution
+
+Licensed under the [MIT License](LICENSE). Designed and maintained by Jeff Langdon / JL Design Network. All rights reserved.

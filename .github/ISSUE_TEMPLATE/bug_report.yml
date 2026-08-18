@@ -1,0 +1,22 @@
+name: "Component Defect Report"
+description: "File a styling defect, animation bug, or rendering issue in JLDN Meters."
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a component defect!
+  - type: textarea
+    id: description
+    attributes:
+      label: Defect Description
+      description: What is rendering incorrectly?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample HTML / CSS Snippet
+      description: Provide the HTML and CSS classes producing the issue.
+      render: html

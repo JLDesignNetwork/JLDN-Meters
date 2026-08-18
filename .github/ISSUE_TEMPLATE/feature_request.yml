@@ -1,0 +1,23 @@
+name: "Theme / Feature Proposal"
+description: "Propose a new gradient theme, animation pattern, or component feature."
+title: "[PROPOSAL]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting a proposal for JLDN Meters!
+  - type: textarea
+    id: problem
+    attributes:
+      label: Concept & Motivation
+      description: What visual effect or integration requirement does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Detailed Proposal
+      description: Describe the proposed CSS variables, keyframe animations, or JavaScript API.
+    validations:
+      required: true

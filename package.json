@@ -1,24 +1,27 @@
 {
-    "name": "jldn/meters",
-    "version": "3.0.3",
-    "description": "Animated layered CSS/HTML progress meters.",
-    "keywords": [
-        "css",
-        "meter",
-        "progress",
-        "bar",
-        "gradient",
-        "animated"
-    ],
-    "author": "JL Designs Network <admin@jldn.org>",
-    "contributors": [
-        "Jeffgl77"
-    ],
-    "files": [
-        "src/script.js",
-        "src/style.css"
-    ],
-    "scripts": {
-        "preinstall": "npx only-allow pnpm"
-    }
+  "name": "@jldn/meters",
+  "version": "2007.4.0-s",
+  "description": "Animated multi-layered CSS/JS progress meters with gradient reveals.",
+  "keywords": [
+    "css",
+    "meter",
+    "progress",
+    "bar",
+    "gradient",
+    "animated",
+    "jldn",
+    "gvs"
+  ],
+  "author": "Jeff Langdon (JL Design Network) <jldesignnetwork@icloud.com>",
+  "contributors": [
+    "Jeffgl77"
+  ],
+  "files": [
+    "src/script.js",
+    "src/style.css"
+  ],
+  "scripts": {
+    "preinstall": "pnpm dlx only-allow pnpm"
+  },
+  "packageManager": "pnpm@11.8.0"
 }
